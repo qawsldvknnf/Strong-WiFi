@@ -1,0 +1,7 @@
+# Strong WiFi
+# لا توجد مكتبات Python خارجية مطلوبة.
+# يعتمد السكربت على مكتبات Python القياسية فقط:
+# subprocess, sys, os, time, string
+#
+# المتطلب الخارجي على Linux:
+# NetworkManager (يوفر الأمر nmcli)
